@@ -8,7 +8,7 @@ shoreline_horizon: 36%
 <section class="apex-section mission-section" aria-labelledby="mission-title">
   <div class="shell apex-narrow">
     <h2 id="mission-title">Mission</h2>
-    <p class="mission-statement">To remain fidelis to ethical Fellowship and dignified inquiry.</p>
+    <p class="mission-statement">Faith, Fellowship, Joy in Dignified, Respectful, Kind inquiry by way of Non-Coercion, Non-Resolution, Non-Closure—Here and Now!</p>
     <a class="text-action" href="https://orientatio.portussophia.com/" target="_blank" rel="noopener noreferrer">Begin with the Declared Interface ↗</a>
   </div>
 </section>
@@ -86,85 +86,32 @@ shoreline_horizon: 36%
 <section class="apex-section what-is-section" aria-labelledby="what-is-title">
   <div class="shell apex-narrow">
     <p class="section-label">Research programme</p>
-    <h2 id="what-is-title">What PortusSophia™ Is Attempting to Build</h2>
-
-    <p class="programme-lede">PortusSophia™ is offered as a candidate field architecture for Abstract Epistemic Discipline—disciplined inquiry under ambiguity, constraint, and incomplete knowledge. It begins from the orientation declared in PS-BIOS-001.</p>
-
-    <blockquote class="programme-callout">
-      <p>Orientation does not determine arrival. It establishes what is being encountered, by way of what, and under which declared limits.</p>
-    </blockquote>
-
-    <div class="programme-overview">
-      <h3>What PortusSophia is</h3>
-      <p>The programme asks how independently developed inquiries may be described, translated, compared, tested, and evaluated without unnecessary loss of distinction, provenance, scope, or boundary.</p>
-      <p>It begins from a practical difficulty: inquiry is never performed upon an object in isolation. The admitted frame conditions what becomes visible, which absences become defects, what further traversal appears warranted, and where closure becomes attractive.</p>
-
-      <blockquote class="programme-callout programme-callout--founder">
-        <p><strong>The tensor was already here.</strong><br>Least effort collapses downward by importing what is missing as an unstated assumption.</p>
-        <footer><cite>Founder’s Note — The Audit as Case</cite></footer>
-      </blockquote>
-
-      <h3>What the programme is attempting to build</h3>
-      <ul class="programme-capacities">
-        <li><strong>Orientation</strong> makes the operative interface, source boundary, regime, purpose, inherited dependencies, and claim standing visible before evaluation proceeds.</li>
-        <li><strong>Restraint</strong> prevents an instrument from claiming more than the admitted evidence, declared interface, or available expertise can carry.</li>
-        <li><strong>Structured emergence</strong> permits new relations and coherence to become available without treating fluency, recurrence, or elegance as establishment.</li>
-        <li><strong>Adjudication</strong> assigns bounded standing after a result appears, including candidate, unresolved, rejected, locally admissible, definitions-relative, or not established.</li>
-      </ul>
-
-      <h3>What it is not</h3>
-      <p>PortusSophia is not presented as a scientific theory, philosophical doctrine, institutional framework, universal explanatory system, or replacement for existing disciplines.</p>
-      <p>It does not claim that framing determines truth. It asks that the frame and its limits remain legible when standing is assigned, without forcing synthesis, erasing remainder, or manufacturing closure. Questions extending beyond one discipline are not treated as moral failures or disciplinary deficiencies.</p>
-    </div>
+    <h2 id="what-is-title">What is PortusSophia™?</h2>
+    <p class="programme-lede">PortusSophia™ is an independent research programme exploring the relational conditions through which distinctions become appreciable.</p>
+    <p>Its inquiry is conducted in fellowship, in fidelity to relational distinguishability, without presuming the exhaustion of its possibilities.</p>
   </div>
 </section>
 
 <section class="apex-section domains-section" aria-labelledby="domains-title">
   <div class="shell">
     <div class="section-heading">
-      <p class="section-label">Architectural disciplines</p>
-      <h2 id="domains-title">Three Architectural Domains</h2>
+      <p class="section-label">Research programmes</p>
+      <h2 id="domains-title">Three Research Programmes</h2>
     </div>
     <div class="domain-grid">
       <article class="domain-card">
         <h3>PortusStructura™</h3>
-        <p class="domain-subtitle">Legibility Grammar</p>
-        <p>PortusStructura investigates how distinctions are formed, preserved, and related so that inquiry may proceed without mistaking resemblance for identity.</p>
-        <ul>
-          <li>distinction formation</li>
-          <li>category boundaries</li>
-          <li>relational grammar</li>
-          <li>explanatory structure</li>
-          <li>legibility before comparison</li>
-        </ul>
+        <p>PortusStructura™ explores the relational conditions through which structure becomes legible. Differentiated patterns, relations and transformations afford appreciation of what persists, changes and becomes available through changing conditions.</p>
       </article>
 
       <article class="domain-card">
         <h3>PortusEthica™</h3>
-        <p class="domain-subtitle">Regime Translation</p>
-        <p>PortusEthica investigates how observations, meanings, responsibilities, and explanatory structures may cross regimes without coercive translation, silent authority expansion, or loss of provenance.</p>
-        <ul>
-          <li>responsible translation</li>
-          <li>provenance retention</li>
-          <li>authority boundaries</li>
-          <li>cost and consequence transfer</li>
-          <li>non-absorption across interfaces</li>
-        </ul>
-        <p class="domain-governing-line">Ethics begins with orientation and restraint, not with prohibition.</p>
+        <p>PortusEthica™ explores the relational conditions through which ethical discernment becomes available in fellowship. Restraint ≅ Orientation ≅ Discipline affords inquiry in which differentiated relations, contributions and consequences may become appreciable without presuming prohibition, resolution or closure.</p>
       </article>
 
       <article class="domain-card">
         <h3>PortusLumen™</h3>
-        <p class="domain-subtitle">Observational Restraint Infrastructure</p>
-        <p>PortusLumen investigates the conditions under which observation, interpretation, and explanatory scope remain aligned—so that seeing more does not become permission to claim more.</p>
-        <ul>
-          <li>observer location</li>
-          <li>description versus interpretation</li>
-          <li>undeclared vantage</li>
-          <li>scope discipline</li>
-          <li>capacity horizons</li>
-          <li>restraint before claim expansion</li>
-        </ul>
+        <p>PortusLumen™ explores the relational conditions through which legibility itself becomes appreciable. Differentiated interfaces, apertures and means of encounter afford examination of what becomes discernible without presuming the exhaustion of its possibilities.</p>
       </article>
     </div>
 
@@ -172,7 +119,7 @@ shoreline_horizon: 36%
       <div class="section-heading">
         <p class="section-label">Constitutional discipline</p>
         <h2 id="axioms-title">The Disciplinary Triad</h2>
-        <p>The three axioms form a single relational structure. Each conditions what the others are permitted to mean; none stands coherently alone.</p>
+        <p>Non-Coercion ≅ Non-Resolution ≅ Non-Closure</p>
       </div>
       <div class="domain-grid axiom-grid">
         <article class="domain-card axiom-card">
@@ -240,10 +187,11 @@ shoreline_horizon: 36%
   <div class="shell">
     <div class="section-heading">
       <p class="section-label">Research preview</p>
-      <h2 id="research-title">A governed map of the work</h2>
-      <p>The research surface distinguishes programme existence, governance operation, usefulness, candidate field status, external recognition, and philosophical correctness.</p>
+      <h2 id="research-title">Explore the Research</h2>
+      <p>Research publications and related inquiries.</p>
     </div>
     <a class="button-link secondary" href="{{ '/research/' | relative_url }}">Explore the Research</a>
+    <a class="button-link secondary" href="https://humanitas.portussophia.com/">PortusHumanitas™</a>
   </div>
 </section>
 
@@ -251,7 +199,7 @@ shoreline_horizon: 36%
   <div class="shell apex-narrow">
     <p class="section-label">Programme encounter</p>
     <h2 id="engage-title">Bring an Inquiry</h2>
-    <p class="section-lede">Bring a paper, model, unresolved problem, failed reduction, domain transition, or challenge to PortusSophia.</p>
+    <p class="section-lede">An invitation to inquiry in fellowship.</p>
     <p>This route is for programme encounter. Fellowships, advisory work, publishing, speaking, workshops, and other professional relationships with James remain on the Founder surface.</p>
     <a class="button-link on-dark" href="{{ '/engage/' | relative_url }}">Bring an Inquiry</a>
   </div>
@@ -259,10 +207,9 @@ shoreline_horizon: 36%
 
 <section class="apex-section founder-accountability" aria-labelledby="founder-title">
   <div class="shell apex-narrow">
-    <p class="section-label">Founder accountability</p>
+    <p class="section-label">Architect</p>
     <h2 id="founder-title">James Roy Dennis</h2>
-    <p class="founder-role">Architect, PortusSophia™ · Founder, PortusSophia, LLC</p>
-    <p>James originated and built the PortusSophia inquiry and its architecture and remains responsible for its research direction, stewardship, admission, and public encounter decisions. AI systems have contributed substantively but boundedly across drafting, research assistance, criticism, comparison, organization, and review.</p>
+    <p class="founder-role">Architect of PortusSophia™ and Founder of PortusSophia, LLC.</p>
     <a class="button-link secondary" href="https://founder.portussophia.com" target="_blank" rel="noopener noreferrer">Visit the Founder portfolio ↗</a>
   </div>
 </section>
@@ -271,8 +218,8 @@ shoreline_horizon: 36%
   <div class="shell apex-narrow">
     <h2 class="visually-hidden" id="closing-title">Closing return</h2>
     <div>
-      <p class="closing-latin" lang="la">Hic et nunc! Ethica ab orientatione et temperantia incipit, non a vetito.</p>
-      <p class="closing-translation"><em>Here and Now!</em> Ethics begins with orientation and restraint, not with prohibition.</p>
+      <p class="closing-latin" lang="la">Faith ≅ Fellowship ≅ Joy</p>
+      <p class="closing-translation"><em>Here and Now!</em></p>
     </div>
   </div>
 </section>
