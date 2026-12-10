@@ -57,27 +57,26 @@ shoreline_horizon: 36%
     <!--
     PortusSophia™ — Here and Now! Invocation Questions
     What is true in this moment without interpretation?
-    What is the smallest honest action I can bear today?
-    What am I trying to control that I don’t actually own?
-    What cost is being displaced if I rush to closure?
-    What can I do that preserves autonomy—mine and theirs?
+    What is the smallest honest action I can approach today?
+    What am I trying to control that I don't actually own?
+    What cost is being displaced if I rush?
+    What can I do that preserves autonomy—mine, theirs, ours?
     Native text is retained so the questions remain directly available to
     readers, accessibility technology, search, and machine agents.
     -->
     <section class="invocation-questions" aria-labelledby="invocation-title">
       <p class="invocation-kicker"><em>Here and Now!</em></p>
-      <h3 id="invocation-title">Invocation Questions</h3>
+      <h3 id="invocation-title">Invocation Questions Offered for Contemplation</h3>
       <div class="invocation-list">
         <p>What is true in this moment without interpretation?</p>
-        <p>What is the smallest honest action I can bear today?</p>
-        <p>What am I trying to control that I don’t actually own?</p>
-        <p>What cost is being displaced if I rush to closure?</p>
-        <p>What can I do that preserves autonomy—mine and theirs?</p>
+        <p>What is the smallest honest action I can approach today?</p>
+        <p>What am I trying to control that I don't actually own?</p>
+        <p>What cost is being displaced if I rush?</p>
+        <p>What can I do that preserves autonomy—mine, theirs, ours?</p>
       </div>
     </section>
 
     <div class="invocation-return" aria-label="Closing return">
-      <p class="invocation-integrity"><strong>Integrity–Begins–Within</strong></p>
       <p class="invocation-here-now"><em>Here and Now!</em></p>
     </div>
   </div>
