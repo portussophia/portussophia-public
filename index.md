@@ -46,6 +46,7 @@ permalink: /
 <p>I wondered why he cared.</p>
 <p>Through this work in-examination of AI, I learned to appreciate the infinite space a room provides when the hinge is not attached to the closed door but the manifold weight in Here and Now!</p>
 <p>Stepping-aside is Not Not-Present and the nullset contains Not-Unaware.</p>
+<p class="mark">Joy-In-Earning</p>
 <p>Faith≅Presence≅Fellowship≅Acceptance≅Joy — Here≅and≅Now!</p></div></section>
 <section id="harbor"><div class="wrap read"><div class="label">PortusSophia™</div><h2>A harbor for inquiry and fellowship</h2>
 <p>PortusSophia™ is an independent research programme. We ask how the tools we make, the questions we inherit and the people we learn from shape what we can see.</p>
