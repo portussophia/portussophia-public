@@ -129,5 +129,4 @@ permalink: /
 <footer class="green center"><div class="wrap"><p class="sign">Faith≅Presence≅Fellowship≅Acceptance≅Joy — Here≅and≅Now!</p>
 <p class="sign"><strong>Remain fidelis-in-Fellowship</strong><br><em>Here≅and≅Now!</em></p>
 <a href="https://founder.portussophia.com/">James Roy Dennis · Architect</a><a href="https://assets.portussophia.com/RIGHTS.md">Rights and use</a><a href="#top">Back to the beginning</a>
-<p class="read">James Roy Dennis directs the research.</p>
 <p>© 2026 PortusSophia, LLC. All rights reserved.</p></div></footer></div>
