@@ -1,21 +1,21 @@
 ---
-layout: harbor-home
+layout: harmonia-home
+header_variant: harmonia
 title: PortusSophia
 permalink: /
 ---
+<style>.harbor-page .wrap{max-width:68rem;margin-inline:auto;padding-inline:clamp(.5rem,3vw,2rem)}.harbor-page .read{max-width:44rem;margin-inline:auto}.harbor-page section{padding-block:clamp(2rem,5vw,4rem)}.harbor-page .center{text-align:center}.harbor-page .harbor-horn{max-width:30rem;margin:1.5rem auto;text-align:center}.harbor-page img{max-width:100%;height:auto}.harbor-page .scene{max-width:56rem;margin:2rem auto}.harbor-page .scene figcaption{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}.harbor-page .mark,.harbor-page .voice,.harbor-page .sign{font-style:italic}.harbor-page details,.harbor-page .sources .row,.harbor-page .doors>div{border-top:1px solid currentColor;padding-block:1rem}.harbor-page summary{cursor:pointer}.harbor-page .num{margin-right:1rem}.harbor-page .doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem}.harbor-page .print-reading{display:none}.harbor-page .local-nav{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center}@media print{.harbor-page details,.harbor-page .local-nav{display:none}.harbor-page .print-reading{display:block}}</style>
 <div class="harbor-page">
-<a class="skip" href="#main">Skip to the page</a>
-<header class="wrap" id="top"><div class="brand">PortusSophia<sup>™</sup></div>
-<nav aria-label="On this page"><a href="#harbor">About</a><a href="#walk">Experiment</a><a href="#company">References</a><a href="#enter">Visit</a></nav></header>
-<main id="main">
-<section id="reflection"><div class="wrap hero"><div><h1>Gap-in-the-Record</h1>
+<nav class="local-nav" aria-label="On this page"><a href="#harbor">About</a><a href="#walk">Experiment</a><a href="#company">References</a><a href="#enter">Visit</a></nav>
+<section id="reflection"><div class="wrap read"><div><h1>Gap-in-the-Record</h1>
 <p>We have developed extraordinary capacities to measure more.</p>
 <p>More what?</p>
 <p>How many breaths might we take?</p>
 <p>How might we account for that which takes our breath away?</p>
 <p>The bounded volume and infinite surface of Here≅and≅Now! where what we attend to matters.</p>
+<figure class="harbor-horn"><img width="576" height="392" src="assets/img/harbor/horn.svg" alt="A line drawing of Gabriel’s Horn, tapering from a wide mouth toward the edge of the page."><figcaption>Gabriel’s Horn &nbsp;·&nbsp; a finite view</figcaption></figure>
 <p>For thousands of years mankind has found new solutions carrying two phrases. "Life can be hard." "We are all human." And as we have busied ourselves to arrive to the next lottery waiting seeking, yearning answers, we sometimes forget the one who asked the right question.</p></div>
-<figure><img width="576" height="392" src="assets/img/harbor/horn.svg" alt="A line drawing of Gabriel’s Horn, tapering from a wide mouth toward the edge of the page."><figcaption>Gabriel’s Horn &nbsp;·&nbsp; a finite view</figcaption></figure></div>
+</div>
 <div class="wrap read"><h2>Teacher's Room</h2>
 <p>I might have been a sophomore. I was a lower-classman twice as I moved from one district to the other.</p>
 <p>Life was confusing and hard. I had hungered many nights as my troubled mother could only attend to me within her capacity. She taught me how-to-care.</p>
@@ -125,8 +125,7 @@ permalink: /
 <p>Received in non-possession, freely offered in fellowship, at each occasion of <em>Here≅and≅Now!</em></p>
 <p class="small">An offering from James Roy Dennis.</p>
 </div></section>
-</main>
-<footer class="green center"><div class="wrap"><p class="sign">Faith≅Presence≅Fellowship≅Acceptance≅Joy — Here≅and≅Now!</p>
+<section class="harbor-closing center"><div class="wrap"><p class="sign">Faith≅Presence≅Fellowship≅Acceptance≅Joy — Here≅and≅Now!</p>
 <p class="sign"><strong>Remain fidelis-in-Fellowship</strong><br><em>Here≅and≅Now!</em></p>
-<a href="https://founder.portussophia.com/">James Roy Dennis · Architect</a><a href="https://assets.portussophia.com/RIGHTS.md">Rights and use</a><a href="#top">Back to the beginning</a>
-<p>© 2026 PortusSophia, LLC. All rights reserved.</p></div></footer></div>
+<a href="https://founder.portussophia.com/">James Roy Dennis · Architect</a><a href="https://assets.portussophia.com/RIGHTS.md">Rights and use</a><a href="#reflection">Back to the beginning</a>
+<p>© 2026 PortusSophia, LLC. All rights reserved.</p></div></section></div>
