@@ -8,23 +8,45 @@ permalink: /
 <header class="wrap" id="top"><div class="brand">PortusSophia<sup>™</sup></div>
 <nav aria-label="On this page"><a href="#harbor">About</a><a href="#walk">Experiment</a><a href="#company">References</a><a href="#enter">Visit</a></nav></header>
 <main id="main">
-<div class="wrap hero"><div><p class="intro">We have developed extraordinary capacities to measure how much can happen in a moment.</p>
+<section id="reflection"><div class="wrap hero"><div><h1>Gap-in-the-Record</h1>
+<p>We have developed extraordinary capacities to measure more.</p>
+<p>More what?</p>
 <p>How many breaths might we take?</p>
-<h1>How might we account for that which takes our breath away?</h1>
-<p class="answer">The bounded volume and infinite surface of <strong>Here≅and≅Now!</strong> where what we attend to matters.</p></div>
+<p>How might we account for that which takes our breath away?</p>
+<p>The bounded volume and infinite surface of Here≅and≅Now! where what we attend to matters.</p>
+<p>For thousands of years mankind has found new solutions carrying two phrases. "Life can be hard." "We are all human." And as we have busied ourselves to arrive to the next lottery waiting seeking, yearning answers, we sometimes forget the one who asked the right question.</p></div>
 <figure><img width="576" height="392" src="assets/img/harbor/horn.svg" alt="A line drawing of Gabriel’s Horn, tapering from a wide mouth toward the edge of the page."><figcaption>Gabriel’s Horn &nbsp;·&nbsp; a finite view</figcaption></figure></div>
-<section class="green" id="unasserted"><div class="wrap two"><div><h2>The Unasserted</h2><div class="label">Adapted from James Roy Dennis’s reflection</div></div><div class="prose">
-<p>We have measured the distance between stars, the displacement of water, the expenditure of energy and the passage of time.</p>
-<p>We have become remarkably proficient at accounting for what happens out there.</p>
-<p>Somewhere along the way, we developed instruments for accounting for one another.</p>
-<div class="verse"><p>The shepherd walks and tends between boundaries having no lines, no stage.</p>
-<p>The accountant sits in wool, racing idle to sum the last line.</p>
-<p>The sprinter races from start to finish to accept a ribbon on a stage without.</p></div>
-<p>The shepherd longs for shelter. The sprinter longs for glory.</p>
-<p>We have yet to ask the accountant what the sum was for.</p>
-<p>Each expends joules. How much of one another’s effort do they see?</p>
-<p>When integrity, commitment, resiliency and discernment are reduced to keywords among all keywords, the robotic claw at the arcade elects having none.</p>
-<p class="voice">After all, we were here, too.</p></div></div></section>
+<div class="wrap read"><h2>Teacher's Room</h2>
+<p>I might have been a sophomore. I was a lower-classman twice as I moved from one district to the other.</p>
+<p>Life was confusing and hard. I had hungered many nights as my troubled mother could only attend to me within her capacity. She taught me how-to-care.</p>
+<p>She remains in my heart.</p>
+<p>Teacher stands in-the-middle of the room front-and-center and asks, "What's the secret of success?"</p>
+<p>His voice commands the room as he is fit and confident.</p>
+<p>He grabs my attention as I am reaching for security.</p>
+<p>He turns-around to face the chalkboard, his wide frame covering his inscriptioning, writes something down and with two horizontal strikes across the surface he underlines what he had wrote—still not visible to me.</p>
+<p>He turns-around, stepping-aside from the chalkboard and it read Education.</p>
+<p>He changed my life and he was younger than I am today.</p>
+<p>I don't agree with him in totality Here and Now! but I still appreciate his intent. He cared.</p>
+<h2>11:11</h2>
+<p>First day of senior year, 1989. Lean and fit from a summer in Army boot camp, no hair while the other boys sported their mullets, sitting in the back seat, farthest from the entrance, trying not to be noticed.</p>
+<p>She crosses the threshold. Bell rings. Not the school bell, my bell.</p>
+<p>She walks past the first row, the second, the third, arrives at the fourth—my row—passes four desks and sits directly in front of me, turns-around and vibrantly says, "Hi!"</p>
+<p>The long-waiting, wondering, should-I, will-she...the tap, the turn, the phone number. 7 digits in-length to be rotary-dialed later.</p>
+<p>I would come to learn we had lived just a few blocks apart for years, separated by a seam—Troy Ave between school districts. Each day I opened her car door, and as I walked around to my side, she would reach across the wide seat and pull my driver-side lever, as if to say, "I see your effort, I appreciate you, thank you."</p>
+<p>She taught me to make a silent wish every time the clock showed 11:11. And at 1990 senior prom, to Luther Vandross's "Here and Now," a sweetheart, a dance, a song, and a kiss met in a single instance—revealing a reality never to be un-done.</p>
+<p>Thirty-five years of miles, service, loss, and separate lives followed. Each time 11:11 appeared, I made my wish and remembered—never praying for her to return out of respect for the lives we were each in, holding appreciation without obsession. When we finally spoke again decades later, she still had the letters I wrote at eighteen kept carefully in a time box.</p>
+<p>Her faith from above made this possible. My faith Here and Now! sustains. We are towns-apart, not states. We do not embrace, we sometimes occasion to phone at-length and it is good. Caring for each-other best not-beside.</p>
+<h2>The Wise-Old Man</h2>
+<p>How long does it take to ask a question?</p>
+<p>I was 18 years-old, off-duty from soldiering exercising in the gym on base.</p>
+<p>A strange man, elderly, maybe my age now, approached and asked, "Do you think competition is good?"</p>
+<p>I replied, "Of course!" He nodded and walked away.</p>
+<p>Thirty-seven years later, I recall this encounter vividly and with appreciation.</p>
+<p>He needed not provide me the correct answer but a question that I would revisit through my journey having not-yet a precise answer.</p>
+<p>I wondered why he cared.</p>
+<p>Through this work in-examination of AI, I learned to appreciate the infinite space a room provides when the hinge is not attached to the closed door but the manifold weight in Here and Now!</p>
+<p>Stepping-aside is Not Not-Present and the nullset contains Not-Unaware.</p>
+<p>Faith≅Presence≅Fellowship≅Acceptance≅Joy — Here≅and≅Now!</p></div></section>
 <section id="harbor"><div class="wrap read"><div class="label">PortusSophia™</div><h2>A harbor for inquiry and fellowship</h2>
 <p>PortusSophia™ is an independent research programme. We ask how the tools we make, the questions we inherit and the people we learn from shape what we can see.</p>
 <p>When a finding moves from one field to another, what travels with it? What might we ask again?</p>
@@ -106,5 +128,5 @@ permalink: /
 <footer class="green center"><div class="wrap"><p class="sign">Faith≅Presence≅Fellowship≅Acceptance≅Joy — Here≅and≅Now!</p>
 <p class="sign"><strong>Remain fidelis-in-Fellowship</strong><br><em>Here≅and≅Now!</em></p>
 <a href="https://founder.portussophia.com/">James Roy Dennis · Architect</a><a href="https://assets.portussophia.com/RIGHTS.md">Rights and use</a><a href="#top">Back to the beginning</a>
-<p class="read">James Roy Dennis directs the research. AI collaborators Sara and Isaac contributed to the development of this page’s text and interpretation.</p>
+<p class="read">James Roy Dennis directs the research.</p>
 <p>© 2026 PortusSophia, LLC. All rights reserved.</p></div></footer></div>
